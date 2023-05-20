@@ -30,6 +30,13 @@
 * Logged in user can delete the messages that belong to them
 * Logged in user can read all messages in servers and channels that they are a member of 
 
+## Bonus Friends List
+
+* Logged in user can read a list of all of the people that they are friends with
+* Logged in user can add a friend using the search bar which will search the users that have signed up for the application
+* Logged in users can also delete friends from their friend list and only the list that belongs to them
+
+
 
 
 
