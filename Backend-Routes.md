@@ -2,7 +2,7 @@
 
 ## User Routes
 
-* ` POST /user/signup` - create a new user 
+* `POST /user/signup` - create a new user 
 *  `GET /user/:id` - get a specific user by ID 
 *  `POST /user/login` - user login 
 *  `DELETE /user/logout` - logout specific user by ID PUT /user/edit - edit a user 
