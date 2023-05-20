@@ -2,39 +2,39 @@
 
 ## User Routes
 
-*  POST /user/signup - create a new user 
-*  GET /user/:id - get a specific user by ID 
-*  POST /user/login - user login 
-*  DELETE /user/logout - logout specific user by ID PUT /user/edit - edit a user 
+* ` POST /user/signup` - create a new user 
+*  `GET /user/:id` - get a specific user by ID 
+*  `POST /user/login` - user login 
+*  `DELETE /user/logout` - logout specific user by ID PUT /user/edit - edit a user 
 
 ## Server Routes
 
-* GET /server/:id - get all servers 
-* POST /server - create a new server 
-* PUT /server/:id - update a specific server by ID
-* DELETE /server/:id - delete a specific server by ID 
+* `GET /server/:id` - get all servers 
+* `POST /server`- create a new server 
+* `PUT /server/:id` - update a specific server by ID
+* `DELETE /server/:id` - delete a specific server by ID 
 
 ## Channel Routes
  
-* GET /channels - get all channels 
-* POST /channels - create a new channel 
-* GET /channels/:id - get a specific channel by ID 
-* PUT /channel/:id - edit a channel by ID 
-* DELETE /channels/:id - delete a specific channel by ID 
-* POST /channel/:id/message - send a message in channel 
-* GET /channel/:id/messages - get all messages in channel 
+* `GET /channels` - get all channels 
+* `POST /channels` - create a new channel 
+* `GET /channels/:id` - get a specific channel by ID 
+* `PUT /channel/:id` - edit a channel by ID 
+* `DELETE /channels/:id` - delete a specific channel by ID 
+* `POST /channel/:id/message` - send a message in channel 
+* `GET /channel/:id/messages` - get all messages in channel 
 
 ## Messages Routes
 
-* GET /messages/:userid/my-messages - get all private server messages that belong to a user by ID 
-* PUT /messages/:id - update a specific message by ID 
-* DELETE /message/:id - delete a message by ID
+* `GET /messages/:userid/my-messages` - get all private server messages that belong to a user by ID 
+* `PUT /messages/:id `- update a specific message by ID 
+* `DELETE /message/:id` - delete a message by ID
 
 ## Bonus Friends List 
 
-* GET /user/friends - get all of the users friends
-* POST /user/add-friend - user can add a friend from the users in the app
-* DELETE /user/remove/:friendId - user removes friend from their friends by ID 
+* `GET /user/friends` - get all of the users friends
+* `POST /user/add-friend` - user can add a friend from the users in the app
+* `DELETE /user/remove/:friendId` - user removes friend from their friends by ID 
 	
 
 
