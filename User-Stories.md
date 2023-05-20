@@ -28,5 +28,32 @@
   - After logging out, I should be redirected to the login page.
   - This provides a convenient way to log out and secure my information.
 
+# Servers
+## Create a Server
+
+## View a Server
+
+## View Direct Messages
+
+## Edit a Server
+
+## Delete a Server
+
+# Channels
+
+## View My Channels
+
+## Create a Channel
+
+## Update a Channel
+
+## Delete a Channel
+
+# Messaging
+
+# Bonus Friends List
+
+
+
 
    
