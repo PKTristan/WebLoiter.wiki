@@ -23,5 +23,13 @@
 * Logged in user can update a channel in a server if they are a member of that server or created it
 * Logged in user can read channel messages and information if they are a member of the server the channel is located 
 
+## Messaging
+
+* Logged in user can create messages within a channel in a server or a private server/direct message
+* Logged in user can update their messages that belong to them 
+* Logged in user can delete the messages that belong to them
+* Logged in user can read all messages in servers and channels that they are a member of 
+
+
 
 
