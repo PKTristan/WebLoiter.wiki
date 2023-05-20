@@ -14,7 +14,7 @@
 ## Log In
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-* When I'm on the /login page:
+* When I'm on the `/login` page:
   - I should be able to enter my email and password on a clearly laid out form.
   - The website should log me in upon successful completion of the log-in form.
 * If I enter invalid data on the log-in form:
