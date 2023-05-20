@@ -30,3 +30,11 @@
 * PUT /messages/:id - update a specific message by ID 
 * DELETE /message/:id - delete a message by ID
 
+## Bonus Friends List 
+
+* GET /user/friends - get all of the users friends
+* POST /user/add-friend - user can add a friend from the users in the app
+* DELETE /user/remove/:friendId - user removes friend from their friends by ID 
+	
+
+
