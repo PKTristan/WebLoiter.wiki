@@ -1,2 +1,27 @@
-Users
+# **MVP List**
+
+## Users 
+
+* Users can sign up, login and logout
+* When user signs their own private server where they can create channels with people from their friends list to have private messaging
+* Users cant use any features without logging in, if not logged in only log in page will show
+* Logged in users are directed to a display page of their profile when they first log in
+* When a user logs out he/she gets redirected to the login page
+
+## Servers/Private Servers
+
+* Logged in user can create a new server
+* Logged in users can view all servers that belong to them or they are a part of on a sidebar
+* If the server belongs to the user or if the user has a role of admin for the current server then they will have permission to edit the server
+* If server belongs to logged in user then only they can delete the server
+* Private Servers belong only to the logged in user and they can create channels with people from their friends each channel can have a maximum of only ten people
+
+## Channels
+
+* Logged in user can create a channel within a server if they are a member of that server
+* Logged in user can delete channel within a server if they are a member or created the server
+* Logged in user can update a channel in a server if they are a member of that server or created it
+* Logged in user can read channel messages and information if they are a member of the server the channel is located 
+
+
 
