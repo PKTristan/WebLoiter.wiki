@@ -51,7 +51,22 @@
 
 # Messaging
 
+## View Server Messages
+
+## Create a Message
+
+## Update a Message
+
+## Delete a Message
+
+
 # Bonus Friends List
+
+## View My Friends
+
+## Add a Friend
+
+## Remove a Friend
 
 
 
