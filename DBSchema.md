@@ -1,3 +1,3 @@
 # DBSCHEMA
 
-![dbdiagram]("C:\Users\Horizon\OneDrive\Desktop\webloiter diagram (1).png")
+![dbdiagram](https://i.imgur.com/dGwCWO5.png)
