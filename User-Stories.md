@@ -9,7 +9,7 @@
   - The website should log me in upon successful completion of the sign-up form.
 * If I enter invalid data on the sign-up form:
   - The website should inform me of the validations that I failed to pass.
-  - The form should repopulate with my entried and the error messages highlighting the areas that I failed.
+  - The form should repopulate with my entries and the error messages highlighting the areas that I failed.
 
 ## Log In
 
