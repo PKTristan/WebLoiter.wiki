@@ -11,3 +11,7 @@
 ## [Database Schema](https://github.com/PKTristan/WebLoiter/wiki/Database-Schema)
 
   Image of the Database Schema for the project.
+
+## [Backend Routes](https://github.com/PKTristan/WebLoiter/wiki/Backend-Routes)
+
+  List of all the backend routes.
