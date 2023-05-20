@@ -4,9 +4,9 @@
 
 * Users can sign up, login and logout
 * When user signs their own private server where they can create channels with people from their friends list to have private messaging
-* Users cant use any features without logging in, if not logged in only log in page will show
+* Users can't use any features without logging in, if not logged in only log in page will show
 * Logged in users are directed to a display page of their profile when they first log in
-* When a user logs out he/she gets redirected to the login page
+* When a user logs out they get redirected to the login page
 
 ## Servers/Private Servers
 
