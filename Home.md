@@ -7,3 +7,7 @@
 ## [Features List](https://github.com/PKTristan/WebLoiter/wiki/Features-List)
 
   List of features need for the minimum viable product. (MVP List)
+
+## [Database Schema](https://github.com/PKTristan/WebLoiter/wiki/Database-Schema)
+
+  Image of the Database Schema for the project.
