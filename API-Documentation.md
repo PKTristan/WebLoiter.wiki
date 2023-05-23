@@ -4,9 +4,9 @@
 
 *  `POST /login` - user login
      * `User: {
-              id: 1,/
-              user_name: demo_user,/
-              email: demo_user@gmail.com/
+              id: 1,
+              user_name: demo_user,
+              email: demo_user@gmail.com
                  }`
 *  `DELETE /logout` - logout specific user by ID
               
