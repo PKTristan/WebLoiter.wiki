@@ -40,11 +40,11 @@
 
 # Bonus Friends List
 
-## View My Friends
+## Read
 
-## Add a Friend
+## Create/Update
 
-## Remove a Friend
+## Delete
 
 
 
