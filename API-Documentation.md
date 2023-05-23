@@ -3,6 +3,7 @@
 ## Session Endpoints
 
 *  `POST /login` - user login
+
      * ``` 
            { "User": {
               "id": 1,
@@ -12,9 +13,11 @@
         ```
 
 *  `DELETE /logout` - logout specific user by ID
+
     * `{ "message": 'Successfully logged out.' }` 
          
-*  `POST /signup` - create a new user 
+*  `POST /signup` - create a new user
+ 
     * ```
             { "New User": {
                 "id": 1, 
@@ -28,9 +31,11 @@
 ## User Endpoints
 
 *  `GET /user/:id` - get a specific user by ID
+
     * `{ "User": {"id": 1, "user_name": demo_user}}`
 
 *  `GET /user/:id/servers` - get a users servers
+
     * ```
            { "User": {
                 "id": 1, 
@@ -51,6 +56,7 @@
 ## Server Endpoints
 
 * `GET /servers` - get all servers
+
    * ```
          { "Servers": [{
                      "id": 1, 
@@ -65,6 +71,7 @@
        ```
 
 * `GET /servers/:id` - get a specific server by ID
+
    * ```
         { "Server": {
                "id": 1,
@@ -78,6 +85,7 @@
      ``` 
 
 * `GET /servers/:id/channels` - get all channels that belong to a server
+
    * ```
         { "Server": {
                  "id": 1,
@@ -90,7 +98,10 @@
                    ]
         }}
      ```
-* `POST /servers`- create a new server 
+
+* `POST /servers`- create a new server
+
+ 
 * `PUT /servers/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
 
