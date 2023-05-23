@@ -3,30 +3,31 @@
 ## Session Endpoints
 
 *  `POST /login` - user login
-     * `User: {
-              id: 1,
-              user_name: demo_user,
-              email: demo_user@gmail.com
-                 }`
+     * `{User: {
+              "id": 1,
+              "user_name": demo_user,
+              "email": demo_user@gmail.com
+                 }}`
 
 *  `DELETE /logout` - logout specific user by ID
-    * `{message: 'Successfully logged out.'}` 
+    * `{"message": 'Successfully logged out.'}` 
          
 *  `POST /signup` - create a new user 
-    * `New User: {id: 1, user_name: demo_user, email: demo_user@gmail.com, createdAt: "2023-05-24 14:35:30", updateAt:"2023-05-24 14:35:36" }`
+    * `{"New User": {"id": 1, "user_name": demo_user, "email": demo_user@gmail.com, "createdAt": "2023-05-24 14:35:30", "updateAt":"2023-05-24 14:35:36" }}`
 
 ## User Endpoints
 
 *  `GET /user/:id` - get a specific user by ID
-    * `User: {id: 1, user_name: demo_user}`
+    * `{"User": {"id": 1, "user_name": demo_user}}`
 *  `GET /user/:id/servers` - get a users servers
-    * `User: {id: 1, user_name: demo_user, Servers: [{id: 1, owner_id: 1, type: Gaming, private: True, direct_message: True}]`  
+    * `{"User": {"id": 1, "user_name": demo_user, "Servers": [{"id": 1, "owner_id": 1, "server_name": 'justloiter', "type": Gaming, "private": True, "direct_message": True}]}`  
 *  `GET /user` - get current user
-    * `User: {id: 1, user_name: demo_user}`
+    * `{"User": {"id": 1, "user_name": demo_user}}`
 
 ## Server Endpoints
 
 * `GET /servers` - get all servers
+   * `{"Servers": [{"id": 1, "server_name": }]}`
 * `GET /servers/:id` - get a specific server by ID
 * `GET /servers/:id/channels` - get all channels that belong to a server
 * `POST /servers`- create a new server 
