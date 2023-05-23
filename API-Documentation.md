@@ -1,4 +1,4 @@
-# Api Documentation
+# API Documentation
 
 ## User Routes
 
