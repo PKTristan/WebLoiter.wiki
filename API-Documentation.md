@@ -4,7 +4,7 @@
 
 *  `POST /login` - user login
      * ``` 
-           { User: {
+           { "User": {
               "id": 1,
               "user_name": demo_user,
               "email": demo_user@gmail.com
@@ -12,11 +12,11 @@
         ```
 
 *  `DELETE /logout` - logout specific user by ID
-    * `{"message": 'Successfully logged out.'}` 
+    * `{ "message": 'Successfully logged out.' }` 
          
 *  `POST /signup` - create a new user 
     * ```
-            {"New User": {
+            { "New User": {
                 "id": 1, 
                 "user_name": demo_user, 
                 "email": demo_user@gmail.com, 
@@ -28,11 +28,11 @@
 ## User Endpoints
 
 *  `GET /user/:id` - get a specific user by ID
-    * `{"User": {"id": 1, "user_name": demo_user}}`
+    * `{ "User": {"id": 1, "user_name": demo_user}}`
 
 *  `GET /user/:id/servers` - get a users servers
     * ```
-           {"User": {
+           { "User": {
                 "id": 1, 
                 "user_name": demo_user, 
                 "Servers": [{
@@ -46,13 +46,13 @@
        ```
   
 *  `GET /user` - get current user
-    * `{"User": {"id": 1, "user_name": demo_user}}`
+    * `{ "User": {"id": 1, "user_name": demo_user}}`
 
 ## Server Endpoints
 
 * `GET /servers` - get all servers
    * ```
-         {"Servers": [{
+         { "Servers": [{
                      "id": 1, 
                      "server_name": 'justloiter', 
                      "owner_id": 1, 
@@ -66,7 +66,7 @@
 
 * `GET /servers/:id` - get a specific server by ID
    * ```
-        { "Server":
+        { "Server": {
                "id": 1,
                "server_name": 'justloiter',
                "owner_id": 1,
@@ -78,6 +78,18 @@
      ``` 
 
 * `GET /servers/:id/channels` - get all channels that belong to a server
+   * ```
+        { "Server": {
+                 "id": 1,
+                 "server_name": 'justloiter',
+                 "owner_id": 1,
+                 "type": 'Gaming',
+                 "Channels": [
+                     {"id": 1, "channel_name": '# general'},
+                     {"id": 2, "channel_name": '# custom-loadouts'}   
+                   ]
+        }}
+     ```
 * `POST /servers`- create a new server 
 * `PUT /servers/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
