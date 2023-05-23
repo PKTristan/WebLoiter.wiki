@@ -20,7 +20,7 @@
 *  `GET /user/:id` - get a specific user by ID
     * `{"User": {"id": 1, "user_name": demo_user}}`
 *  `GET /user/:id/servers` - get a users servers
-    * `{"User": {"id": 1, "user_name": demo_user, "Servers": [{"id": 1, "owner_id": 1, "server_name": 'justloiter', "type": Gaming, "private": True, "direct_message": True}]}`  
+    * `{"User": {"id": 1, "user_name": demo_user, "Servers": [{"id": 1, "server_name": 'justloiter', "owner_id": 1, "type": Gaming, "private": True, "direct_message": True}]}`  
 *  `GET /user` - get current user
     * `{"User": {"id": 1, "user_name": demo_user}}`
 
