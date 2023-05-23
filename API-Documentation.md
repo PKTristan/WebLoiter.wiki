@@ -16,8 +16,8 @@
          
 *  `POST /signup` - create a new user 
     * ```
-     {"New User": {
-                "id": 1, 
+            {"New User": {
+                     "id": 1, 
                 "user_name": demo_user, 
                 "email": demo_user@gmail.com, 
                 "createdAt": "2023-05-24 14:35:30", 
