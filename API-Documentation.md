@@ -1,20 +1,21 @@
 # API Documentation
 
-## User Routes
+## Session Endpoints
+## User Endpoints
 
 *  `POST /user/signup` - create a new user 
 *  `GET /user/:id` - get a specific user by ID 
 *  `POST /user/login` - user login 
 *  `DELETE /user/logout` - logout specific user by ID PUT /user/edit - edit a user 
 
-## Server Routes
+## Server Endpoints
 
 * `GET /server/:id` - get all servers 
 * `POST /server`- create a new server 
 * `PUT /server/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
 
-## Channel Routes
+## Channel Endpoints
  
 * `GET /channels` - get all channels 
 * `POST /channels` - create a new channel 
@@ -24,11 +25,14 @@
 * `POST /channel/:id/message` - send a message in channel 
 * `GET /channel/:id/messages` - get all messages in channel 
 
-## Messages Routes
+## Message Endpoints
 
 * `GET /messages/:userid/my-messages` - get all private server messages that belong to a user by ID 
 * `PUT /messages/:id `- update a specific message by ID 
 * `DELETE /message/:id` - delete a message by ID
+
+## Messaging via Private Server Endpoints
+
 
 ## Bonus Friends List 
 
