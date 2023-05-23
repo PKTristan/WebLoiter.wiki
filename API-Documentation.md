@@ -101,7 +101,10 @@
 
 * `POST /servers`- create a new server
 
- 
+    * ```
+
+```
+
 * `PUT /servers/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
 
