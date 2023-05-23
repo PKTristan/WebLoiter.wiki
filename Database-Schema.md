@@ -1,3 +1,3 @@
-# Web Loiter Database Schema
+# WebLoiter Database Schema
 
 ![dbdiagram](https://i.imgur.com/dGwCWO5.png)
