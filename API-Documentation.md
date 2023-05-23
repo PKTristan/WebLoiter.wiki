@@ -1,23 +1,27 @@
 # API Documentation
 
 ## Session Endpoints
+*  `POST /login` - user login 
+*  `DELETE /logout` - logout specific user by ID PUT /user/edit - edit a user 
+*  `POST /user/signup` - create a new user 
+
 ## User Endpoints
 
-*  `POST /user/signup` - create a new user 
-*  `GET /user/:id` - get a specific user by ID 
-*  `POST /user/login` - user login 
-*  `DELETE /user/logout` - logout specific user by ID PUT /user/edit - edit a user 
+*  `GET /user/:id` - get a specific user by ID
+*  `GET /user/:id/servers` - get a users servers 
+*  `GET /users` - get all users
 
 ## Server Endpoints
 
-* `GET /server/:id` - get all servers 
-* `POST /server`- create a new server 
-* `PUT /server/:id` - update a specific server by ID
+* `GET /servers` - get all servers
+* `GET /servers/:id` - get a specific server by ID
+* `GET /servers/:id/channels` - get all channels that belong to a server
+* `POST /servers`- create a new server 
+* `PUT /servers/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
 
 ## Channel within Server Endpoints
- 
-* `GET /channels` - get all channels 
+
 * `POST /channels` - create a new channel 
 * `GET /channels/:id` - get a specific channel by ID 
 * `PUT /channel/:id` - edit a channel by ID 
@@ -27,18 +31,13 @@
 
 ## Message Endpoints
 
-* `GET /messages/:userid/my-messages` - get all private server messages that belong to a user by ID 
 * `PUT /messages/:id `- update a specific message by ID 
 * `DELETE /message/:id` - delete a message by ID
 
-## Messaging via Private Server Endpoints
 
 
-## Bonus Friends List 
 
-* `GET /user/friends` - get all of the users friends
-* `POST /user/add-friend` - user can add a friend from the users in the app
-* `DELETE /user/remove/:friendId` - user removes friend from their friends by ID 
+
 	
 
 
