@@ -17,11 +17,12 @@
 *  `POST /signup` - create a new user 
     * ```
             {"New User": {
-                     "id": 1, 
+                "id": 1, 
                 "user_name": demo_user, 
                 "email": demo_user@gmail.com, 
                 "createdAt": "2023-05-24 14:35:30", 
-                "updateAt": "2023-05-24 14:35:36" }}
+                "updateAt": "2023-05-24 14:35:36" 
+                }}
       ```
 
 ## User Endpoints
