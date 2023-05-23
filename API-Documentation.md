@@ -122,7 +122,7 @@
    * ``` 
         {"Server": {
                      "id": 2,
-                      "server_name": 'justkeepsniping',
+                      "server_name": 'justkeepsnipin',
                       "owner_id": 1,
                       "type": 'Gaming',
                       "avatar": 'image.url',
