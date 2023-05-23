@@ -15,7 +15,7 @@
 * `PUT /server/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
 
-## Channel Endpoints
+## Channel within Server Endpoints
  
 * `GET /channels` - get all channels 
 * `POST /channels` - create a new channel 
