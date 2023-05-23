@@ -51,6 +51,7 @@
        ```
   
 *  `GET /user` - get current user
+
     * `{ "User": {"id": 1, "user_name": demo_user}}`
 
 ## Server Endpoints
@@ -117,6 +118,22 @@
       ```
 
 * `PUT /servers/:id` - update a specific server by ID
+
+   * ``` 
+        {"Server": {
+                     "id": 2,
+                      "server_name": 'justkeepsniping',
+                      "owner_id": 1,
+                      "type": 'Gaming',
+                      "avatar": 'image.url',
+                      "server_details": 'this server is mostly for convos about snipers loadouts in 
+                      mw2',
+                      "private": True,
+                      "direct_message": False
+        }}
+
+      ```
+
 * `DELETE /server/:id` - delete a specific server by ID 
 
 ## Channel within Server Endpoints
