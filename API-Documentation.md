@@ -4,7 +4,7 @@
 
 *  `POST /login` - user login 
 *  `DELETE /logout` - logout specific user by ID PUT /user/edit - edit a user 
-*  `POST /user/signup` - create a new user 
+*  `POST /signup` - create a new user 
 
 ## User Endpoints
 
