@@ -3,7 +3,7 @@
 ## Session Endpoints
 
 *  `POST /login` - user login 
-*  `DELETE /logout` - logout specific user by ID PUT /user/edit - edit a user 
+*  `DELETE /logout` - logout specific user by ID
 *  `POST /signup` - create a new user 
 
 ## User Endpoints
