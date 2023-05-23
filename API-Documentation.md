@@ -51,7 +51,18 @@
 ## Server Endpoints
 
 * `GET /servers` - get all servers
-   * `{"Servers": [{"id": 1, "server_name": 'justloiter', "owner_id": 1, "type": 'Gaming', "avatar": 'image.url', "private": True, "direct_message": True, "createdAt": "2023-05-24 14:35:30"}]}`
+   * ```
+         {"Servers": [{
+                     "id": 1, 
+                     "server_name": 'justloiter', 
+                     "owner_id": 1, 
+                     "type": 'Gaming', 
+                     "avatar": 'image.url', 
+                     "private": True, 
+                     "direct_message": True, 
+                     "createdAt": "2023-05-24 14:35:30"
+                     }]}
+       ```
 
 * `GET /servers/:id` - get a specific server by ID
 * `GET /servers/:id/channels` - get all channels that belong to a server
