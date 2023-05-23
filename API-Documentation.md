@@ -135,6 +135,7 @@
       ```
 
 * `DELETE /server/:id` - delete a specific server by ID
+
    * ```
        {
          "message": 'Successfuly deleted'
