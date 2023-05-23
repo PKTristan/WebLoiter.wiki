@@ -1,6 +1,7 @@
 # API Documentation
 
 ## Session Endpoints
+
 *  `POST /login` - user login 
 *  `DELETE /logout` - logout specific user by ID PUT /user/edit - edit a user 
 *  `POST /user/signup` - create a new user 
@@ -9,7 +10,7 @@
 
 *  `GET /user/:id` - get a specific user by ID
 *  `GET /user/:id/servers` - get a users servers 
-*  `GET /users` - get all users
+*  `GET /user` - get current user
 
 ## Server Endpoints
 
