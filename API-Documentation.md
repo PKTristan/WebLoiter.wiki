@@ -134,7 +134,12 @@
 
       ```
 
-* `DELETE /server/:id` - delete a specific server by ID 
+* `DELETE /server/:id` - delete a specific server by ID
+   * ```
+       {
+         "message": 'Successfuly deleted'
+       }
+     ``` 
 
 ## Channel within Server Endpoints
 
