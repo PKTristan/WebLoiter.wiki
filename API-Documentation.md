@@ -32,7 +32,7 @@
 
 ## Message Endpoints
 
-* `PUT /messages/:id `- update a specific message by ID 
+* `PUT /message/:id `- update a specific message by ID 
 * `DELETE /message/:id` - delete a message by ID
 
 
