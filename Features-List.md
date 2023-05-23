@@ -30,12 +30,6 @@
 * Logged in user can delete their private server 
 
 
-## Bonus Friends List
-
-* Logged in user can view their friends list
-* Logged in user can add a friend
-* Logged in user can delete a friend
-
 
 
 
