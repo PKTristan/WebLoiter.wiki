@@ -65,6 +65,18 @@
        ```
 
 * `GET /servers/:id` - get a specific server by ID
+   * ```
+        { "Server":
+               "id": 1,
+               "server_name": 'justloiter',
+               "owner_id": 1,
+               "type": 'Gaming',
+               "private": True,
+               "direct_message": True
+         }}       
+
+     ``` 
+
 * `GET /servers/:id/channels` - get all channels that belong to a server
 * `POST /servers`- create a new server 
 * `PUT /servers/:id` - update a specific server by ID
