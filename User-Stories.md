@@ -11,7 +11,7 @@
   - The website should inform me of the validations that I failed to pass.
   - The form should repopulate with my entries and the error messages highlighting the areas that I failed.
 
-## Log In
+## Log In:
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the `/login` page:
@@ -21,7 +21,7 @@
   - The website should inform me of the validations I failed to pass.
   - The form should repopulate with my valid entries (except my password).
 
-## Log Out
+## Log Out:
 * As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
 * While on any page of the site:
   - I should be able to log out of my account by clicking the log out button.
