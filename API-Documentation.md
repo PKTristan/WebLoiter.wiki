@@ -101,9 +101,20 @@
 
 * `POST /servers`- create a new server
 
-    * ```
+    * ``` 
+        {"New Server": {
+                     "id": 2,
+                      "server_name": 'justkeepsniping',
+                      "owner_id": 1,
+                      "type": 'Gaming',
+                      "avatar": 'image.url',
+                      "server_details": 'this server is mostly for convos about snipers loadouts in 
+                      mw2',
+                      "private": True,
+                      "direct_message": False
+        }}
 
-```
+      ```
 
 * `PUT /servers/:id` - update a specific server by ID
 * `DELETE /server/:id` - delete a specific server by ID 
