@@ -39,7 +39,7 @@
 
 ## Delete a Server
 
-# Channels
+# Channels within Servers
 
 ## View My Channels
 
@@ -49,7 +49,17 @@
 
 ## Delete a Channel
 
-# Messaging
+# Messages
+
+## View Server Messages
+
+## Create a Message
+
+## Update a Message
+
+## Delete a Message
+
+# Messaging via Private Server
 
 ## View Server Messages
 
