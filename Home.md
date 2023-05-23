@@ -6,7 +6,7 @@
 
 ## [Features List](https://github.com/PKTristan/WebLoiter/wiki/Features-List)
 
-  List of features need for the minimum viable product. (MVP List)
+  List of features needed for the minimum viable product. (MVP List)
 
 ## [Database Schema](https://github.com/PKTristan/WebLoiter/wiki/Database-Schema)
 
@@ -14,4 +14,4 @@
 
 ## [API Documentation](https://github.com/PKTristan/WebLoiter/wiki/API-Documentation)
 
-  List of all the backend routes.
+  API Docs
