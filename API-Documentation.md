@@ -9,7 +9,7 @@
               email: demo_user@gmail.com
                  }`
 *  `DELETE /logout` - logout specific user by ID
-              
+    * `{message: 'Successfully logged out.'}`          
 *  `POST /signup` - create a new user 
 
 ## User Endpoints
