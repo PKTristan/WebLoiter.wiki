@@ -16,7 +16,9 @@
     
     * ```
        {
+
          "message": 'Successfuly deleted.'
+
        }
      ```
 
