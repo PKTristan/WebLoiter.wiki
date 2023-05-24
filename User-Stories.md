@@ -16,7 +16,6 @@
 * Other members in the server
 * Existing channels in the server
 
-**If I am not logged in I want to be redirected to the homepage**
 
 **Acceptance Criteria: I should be able to**
 * View all servers, where I am a member
@@ -58,7 +57,6 @@
 **Acceptance Criteria: I should be able to**
 * View channels in a server
 
-**If I am not logged in I want to be redirected to the homepage**
 
 ## Update
 * I should be able to update a channel name if I have valid permissions
@@ -86,8 +84,6 @@
 **Acceptance Criteria: I should be able to..**
 * View messages in a channel
 
-**If I am not logged in I want to be redirected to the homepage**
-
 ## Update 
 * I want to be able to update any messages I sent in a channel
 
@@ -112,7 +108,6 @@
 **Acceptance Criteria: I should be able to..**
 * Receive private messages from other users
 
-**If I am not logged in I want to be redirected to the homepage**
 
 ## Delete
 * If I accidentally send a message, I want to be able to delete it
