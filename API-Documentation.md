@@ -5,7 +5,7 @@
 *  `POST /login` - user login
 
      * ``` 
-           { "User": {
+           {"User": {
               "id": 1,
               "user_name": 'demo_user',
               "email": 'demo_user@gmail.com'
@@ -19,7 +19,7 @@
 *  `POST /signup` - create a new user
  
     * ```
-            { "New User": {
+            {"New User": {
                 "id": 1, 
                 "user_name": 'demo_user', 
                 "email": 'demo_user@gmail.com', 
@@ -32,12 +32,12 @@
 
 *  `GET /user/:id` - get a specific user by ID
 
-    * `{ "User": {"id": 1, "user_name": 'demo_user'}}`
+    * `{"User": {"id": 1, "user_name": 'demo_user'}}`
 
 *  `GET /user/:id/servers` - get a users servers
 
     * ```
-           { "User": {
+           {"User": {
                 "id": 1, 
                 "user_name": 'demo_user', 
                 "Servers": [{
@@ -52,14 +52,14 @@
   
 *  `GET /user` - get current user
 
-    * `{ "User": {"id": 1, "user_name": 'demo_user'}}`
+    * `{"User": {"id": 1, "user_name": 'demo_user'}}`
 
 ## Server Endpoints
 
 * `GET /servers` - get all servers
 
    * ```
-         { "Servers": [{
+         {"Servers": [{
                      "id": 1, 
                      "server_name": 'justloiter', 
                      "owner_id": 1, 
@@ -74,7 +74,7 @@
 * `GET /servers/:id` - get a specific server by ID
 
    * ```
-        { "Server": {
+        {"Server": {
                "id": 1,
                "server_name": 'justloiter',
                "owner_id": 1,
@@ -88,7 +88,7 @@
 * `GET /servers/:id/channels` - get all channels that belong to a server
 
    * ```
-        { "Server": {
+        {"Server": {
                  "id": 1,
                  "server_name": 'justloiter',
                  "owner_id": 1,
@@ -144,7 +144,14 @@
 
 ## Channel within Server Endpoints
 
-* `POST /channels` - create a new channel 
+* `POST /channels` - create a new channel
+   * ```
+         {"New Channel": {
+                     "id": 2,
+                      "channel_name": '# clips'
+                      "server_id": 2 
+         }}
+     ``` 
 * `GET /channels/:id` - get a specific channel by ID 
 * `PUT /channel/:id` - edit a channel by ID 
 * `DELETE /channels/:id` - delete a specific channel by ID 
