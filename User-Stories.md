@@ -3,84 +3,114 @@
 ## Create 
 * If a user is logged in, I would like them to be able to create a server
 
-**Acceptance Criteria: A logged in user should be able to**
+**Acceptance Criteria: I should be able to**
 * Click create server and be prompted with a forum to create a server
 * Upload a server avatar
 * Upload a server name
 * (Optional) Upload server details
 
 ## Read
-**As a logged in user, I want to see**
+**If I am logged in I want to see**
 * Other members in the server
+* Existing channels in the server
 
-**Acceptance Criteria: A logged in user should be able to**
+**If I am not logged in I want to be redirected to the homepage**
+
+**Acceptance Criteria: I should be able to**
 * View servers only with valid permissions
 * Click server image and be redirected to server page
 * (With admin role) Click an update button that redirects to the update server forum
 * (With owner role) Click a delete button that will delete a server
 
 ## Update
-**As an authorized role, I want to be able to update server**
-* Name
-* Avatar
-* Details
+** If I am an admin or owner I want to be able to update server information**
 
-**Acceptance Criteria: A user with valid credentials should be able to update the following:**
+**Acceptance Criteria: As a user with valid credentials I should be able to update the following:**
 * Name
 * Avatar
 * Details
 
 
 ## Delete
-**As a server owner, I want to be able to**
-* Delete a server
+**I want to be able to delete a server if I am the owner of it**
 
-**Acceptance Criteria: A valid server owner**
+**Acceptance Criteria: As valid server owner I..**
 * Should be displayed a delete button
-* Should be prompted with a confirmation page prior to successful deletion
+* Should be prompted with a module prior to successful deletion
 * Should be given confirmation of server deletion
 
 # Channels within Servers
 
 ## Create
-**As a logged in user, I want to**
-* Be able to create a post in an existing channel
-* (Admin role) Be able to create a channel
+**I want to be able to create post in channels**
+**As a server admin/owner I want to be able to create a channel**
 
 
+**Acceptance Criteria: I should be able to**
+* Create a post in a channel
+* With valid permissions create a channel
 
 ## Read
-**As a logged in user, I want to have displayed**
+**I want to have displayed**
 * Channels within my current server
 * Post in channels
 
-
+**Acceptance Criteria: 
 
 **Acceptance Criteria: A logged in user should be able to**
-* View channels only with valid permissions
+* View channels in a server
+
 ## Update
+** I should be able to update a post I made**
 
 ## Delete
+** I should be able to delete a post I made**
 
 # Messages
 
 ## Create
+* If I am in a server, I want to be able to create a message in that servers channel
+
+**Acceptance Criteria: I should be able to..**
+* Send non-empty messages to a channel
+
+
 
 ## Read
+* If I am in a server, I want to be able to view all messages in that servers channel
+
+**Acceptance Criteria: I should be able to..**
+* View messages in a channel
 
 ## Update 
+* I want to be able to update any messages I sent in a channel
+
+**Acceptance Criteria: I should be able to..**
+* Edit messages that I sent in a channel
 
 ## Delete
+* I want to be able to delete any messages I have sent in a channel
 
 # Messaging via Private Server
 
 ## Create
+* I want to be able to send private messages to other users
+
+**Acceptance Criteria: I should be able to..**
+* Send private messages to other users
+
 
 ## Read
+* I want to be able to read and receive messages from other users
 
-## Update
+**Acceptance Criteria: I should be able to..**
+* Receive private messages from other users
 
 ## Delete
+* If I accidentally send a message, I want to be able to delete it
+
+**Acceptance Criteria: I should be able to..**
+* Delete messages only if I am the sender
 
 
 
