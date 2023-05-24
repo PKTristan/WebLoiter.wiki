@@ -3,13 +3,11 @@
 # Servers
 
 ## Create 
-* I would like to be able to create a server
+* As a logged in user I would like to create my own Server
+  * I should see a plus sign icon in my server nav bar
+    * when I hover over the plus sign it should have a popup
+      saying create server
 
-**Acceptance Criteria: I should be able to**
-* Click create server and be prompted with a modal to create a server
-* Upload a server avatar
-* Upload a server name
-* (Optional) Upload server details
 
 ## Read
 **If I am logged in I want to see**
