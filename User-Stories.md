@@ -7,7 +7,7 @@
   * I should see a plus sign icon in my server nav bar
     * when I hover over the plus sign it should have a popup
       saying create server
-    * when i click on the plus sign it should open a modal with
+    * when I click on the plus sign it should open a modal with
       the create server form
 * In my create server form the create server button should be
   disabled if all required fields are empty
@@ -19,16 +19,16 @@
   that I am a member of in my server nav bar by their avatar
   * if the server was created without an avatar it should have a
     default one
-  * when i hover over any server it should have a popup with the
+  * when I hover over any server it should have a popup with the
     name of the server
 
 ## Update
-* If I am an admin or owner I want to be able to update server information
-
-**Acceptance Criteria: As a user with valid credentials I should be able to update the following:**
-* Name
-* Avatar
-* Details
+* As a logged in user who is an owner/admin I should see an edit button for my server
+* When I hover my edit button I should see a popup of the word "edit"
+* When I click on edit, it should open a modal with my create server form
+* All values in modal should display current values of server
+* My "create server" button should be renamed to "update server"
+* If any errors, they should be displayed on the form
 
 ## Delete
 * I want to be able to delete a server if I am the owner of it
