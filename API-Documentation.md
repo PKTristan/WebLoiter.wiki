@@ -14,11 +14,11 @@
 
 *  `DELETE /logout` - logout specific user by ID
     
-    * ```
+    * `
        {
          "message": 'Successfuly deleted.'
        }
-     ```
+     `
 
 *  `POST /signup` - create a new user
  
