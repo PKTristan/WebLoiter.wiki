@@ -31,12 +31,11 @@
 * If any errors, they should be displayed on the form
 
 ## Delete
-* I want to be able to delete a server if I am the owner of it
-
-**Acceptance Criteria: As valid server owner I..**
-* Should be displayed a delete button
-* Should be prompted with a module prior to successful deletion
-* Should be given confirmation of server deletion
+* If I am the owner of a server, I should see a trash can symbol next to the edit button
+* When hovering over trash can I should see a popup with the word "delete"
+* Clicking on delete button prompts a confirmation modal
+* If I click cancel, I should be redirected to my homepage
+* If I click yes, I should be given a confirmation of my server deletion and returned to homepage
 
 # Channels within Servers
 
