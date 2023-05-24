@@ -24,16 +24,16 @@
 
 ## Update
 * As a logged in user who is an owner/admin I should see an edit button for my server
-* When I hover my edit button I should see a popup of the word "edit"
-* When I click on edit, it should open a modal with my create server form
+  * When I hover my edit button I should see a popup of the word "edit"
+  * When I click on edit, it should open a modal with my create server form
 * All values in modal should display current values of server
 * My "create server" button should be renamed to "update server"
 * If any errors, they should be displayed on the form
 
 ## Delete
 * If I am the owner of a server, I should see a trash can symbol next to the edit button
-* When hovering over trash can I should see a popup with the word "delete"
-* Clicking on delete button prompts a confirmation modal
+  * When hovering over trash can I should see a popup with the word "delete"
+  * Clicking on delete button prompts a confirmation modal
 * If I click cancel, I should be redirected to my homepage
 * If I click yes, I should be given a confirmation of my server deletion and returned to homepage
 
