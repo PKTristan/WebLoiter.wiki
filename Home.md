@@ -4,7 +4,7 @@
   
   List of user stories for each feature and what they expect of it.
 
-## [Features List](https://github.com/PKTristan/WebLoiter/wiki/Features-List)
+## [MVP List](https://github.com/PKTristan/WebLoiter/wiki/MVP-List)
 
   List of features needed for the minimum viable product. (MVP List)
 
