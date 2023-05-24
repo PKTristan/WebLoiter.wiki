@@ -7,8 +7,8 @@
      * ``` 
            { "User": {
               "id": 1,
-              "user_name": demo_user,
-              "email": demo_user@gmail.com
+              "user_name": 'demo_user',
+              "email": 'demo_user@gmail.com'
                  }} 
         ```
 
@@ -21,8 +21,8 @@
     * ```
             { "New User": {
                 "id": 1, 
-                "user_name": demo_user, 
-                "email": demo_user@gmail.com, 
+                "user_name": 'demo_user', 
+                "email": 'demo_user@gmail.com', 
                 "createdAt": "2023-05-24 14:35:30", 
                 "updateAt": "2023-05-24 14:35:36" 
                 }}
@@ -32,14 +32,14 @@
 
 *  `GET /user/:id` - get a specific user by ID
 
-    * `{ "User": {"id": 1, "user_name": demo_user}}`
+    * `{ "User": {"id": 1, "user_name": 'demo_user'}}`
 
 *  `GET /user/:id/servers` - get a users servers
 
     * ```
            { "User": {
                 "id": 1, 
-                "user_name": demo_user, 
+                "user_name": 'demo_user', 
                 "Servers": [{
                             "id": 1, 
                             "server_name": 'justloiter', 
@@ -52,7 +52,7 @@
   
 *  `GET /user` - get current user
 
-    * `{ "User": {"id": 1, "user_name": demo_user}}`
+    * `{ "User": {"id": 1, "user_name": 'demo_user'}}`
 
 ## Server Endpoints
 
