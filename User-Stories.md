@@ -45,7 +45,6 @@
 * I want to be able to create post in channels
 **As a server admin/owner I want to be able to create a channel**
 
-
 **Acceptance Criteria: I should be able to**
 * Create a post in a channel
 * With valid permissions create a channel
@@ -56,16 +55,20 @@
 * Post in channels
  
 
-**Acceptance Criteria: A logged in user should be able to**
+**Acceptance Criteria: I should be able to**
 * View channels in a server
 
 **If I am not logged in I want to be redirected to the homepage**
 
 ## Update
-** I should be able to update a post I made**
+* I should be able to update a channel name if I have valid permissions
+
+**Acceptance Criteria: I should be able to..**
+* Edit a channel name
+
 
 ## Delete
-** I should be able to delete a post I made**
+* I should be able to delete a post I made
 
 # Messages
 
