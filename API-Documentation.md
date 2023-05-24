@@ -137,7 +137,7 @@
 
    * ```
        {
-         "message": 'Successfuly deleted'
+         "message": 'Successfuly deleted.'
        }
      ``` 
 
@@ -167,13 +167,20 @@
 
    * ```
          {"Channel": {
-                   "id": 1,
-                   "channel_name": '# general',
+                   "id": 2,
+                   "channel_name": '# share-loadouts',
                    "server_id": 2
          }}
      ``` 
 
-* `DELETE /channels/:id` - delete a specific channel by ID 
+* `DELETE /channels/:id` - delete a specific channel by ID
+   
+   * ```
+       {
+         "message": 'Successfuly deleted.'
+       }
+     ``` 
+  
 * `POST /channel/:id/message` - send a message in channel 
 * `GET /channel/:id/messages` - get all messages in channel 
 
