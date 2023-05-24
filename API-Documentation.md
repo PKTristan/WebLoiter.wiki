@@ -34,6 +34,18 @@
 
 ## User Endpoints
 
+*  `GET /users` - get all users
+
+     * ``` 
+           {"Users": [ 
+              {
+              "id": 1,
+              "user_name": 'demo_user'
+              }
+           ]} 
+        ```
+
+
 *  `GET /user/:id` - get a specific user by ID
 
      * ``` 
