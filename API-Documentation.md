@@ -125,7 +125,9 @@
                       "server_details": 'this server is mostly for convos about snipers loadouts in 
                       mw2',
                       "private": True,
-                      "direct_message": False
+                      "direct_message": False,
+                      "createdAt": "2023-05-24 14:35:30", 
+                      "updateAt": "2023-05-24 14:35:36" 
         }}
 
       ```
@@ -163,7 +165,9 @@
          {"New Channel": {
                      "id": 2,
                       "channel_name": '# custom-loadouts'
-                      "server_id": 2 
+                      "server_id": 2,
+                      "createdAt": "2023-05-24 14:35:30", 
+                      "updateAt": "2023-05-24 14:35:36" 
          }}
      ``` 
 
@@ -202,7 +206,9 @@
                      "id": 1,
                      "message": 'hey guys whats up! imma hop on in 10 min',
                      "user_id": 1,
-                     "channel_id": 2
+                     "channel_id": 2,
+                     "createdAt": "2023-05-24 14:35:30", 
+                     "updateAt": "2023-05-24 14:35:36" 
        }}  
      ``` 
 
