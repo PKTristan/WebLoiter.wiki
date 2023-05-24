@@ -15,13 +15,12 @@
 
 
 ## Read
-**If I am logged in I want to see**
-* Other members in the server
-* Existing channels in the server
-
-**Acceptance Criteria: I should be able to**
-* View all servers, where I am a member
-* Click server avatar and be redirected to server page
+* As a logged in user I would like to view all the servers
+  that I am a member of in my server nav bar by their avatar
+  * if the server was created without an avatar it should have a
+    default one
+  * when i hover over any server it should have a popup with the
+    name of the server
 
 ## Update
 * If I am an admin or owner I want to be able to update server information
