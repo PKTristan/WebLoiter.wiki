@@ -1,10 +1,10 @@
 # Servers
 
 ## Create 
-* If a user is logged in, I would like them to be able to create a server
+* I would like to be able to create a server
 
 **Acceptance Criteria: I should be able to**
-* Click create server and be prompted with a forum to create a server
+* Click create server and be prompted with a module to create a server
 * Upload a server avatar
 * Upload a server name
 * (Optional) Upload server details
@@ -60,6 +60,8 @@
 **Acceptance Criteria: A logged in user should be able to**
 * View channels in a server
 
+**If I am not logged in I want to be redirected to the homepage**
+
 ## Update
 ** I should be able to update a post I made**
 
@@ -81,6 +83,8 @@
 
 **Acceptance Criteria: I should be able to..**
 * View messages in a channel
+
+**If I am not logged in I want to be redirected to the homepage**
 
 ## Update 
 * I want to be able to update any messages I sent in a channel
@@ -105,6 +109,8 @@
 
 **Acceptance Criteria: I should be able to..**
 * Receive private messages from other users
+
+**If I am not logged in I want to be redirected to the homepage**
 
 ## Delete
 * If I accidentally send a message, I want to be able to delete it
