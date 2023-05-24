@@ -94,8 +94,7 @@
                  "owner_id": 1,
                  "type": 'Gaming',
                  "Channels": [
-                     {"id": 1, "channel_name": '# general'},
-                     {"id": 2, "channel_name": '# custom-loadouts'}   
+                     {"id": 1, "channel_name": '# general'}  
                    ]
         }}
      ```
@@ -148,7 +147,7 @@
    * ```
          {"New Channel": {
                      "id": 2,
-                      "channel_name": '# clips'
+                      "channel_name": '# custom-loadouts'
                       "server_id": 2 
          }}
      ``` 
