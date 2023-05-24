@@ -14,11 +14,12 @@
 
 *  `DELETE /logout` - logout specific user by ID
     
-    * `
+    * ```
        {
-         "message": 'Successfuly deleted.'
+         "message": 'Successfuly deleted.',
+         "user_id": 1
        }
-     `
+     ```
 
 *  `POST /signup` - create a new user
  
@@ -165,7 +166,8 @@
 
    * ```
        {
-         "message": 'Successfuly deleted.'
+         "message": 'Successfuly deleted.',
+         "server_id": 1
        }
      ``` 
 
@@ -207,7 +209,8 @@
    
    * ```
        {
-         "message": 'Successfuly deleted.'
+         "message": 'Successfuly deleted.',
+         "channel_id": 1
        }
      ``` 
   
@@ -256,6 +259,7 @@
    * ```
        {
          "message": 'Successfuly deleted.'
+         "message_id": 1
        }
      ``` 
 
