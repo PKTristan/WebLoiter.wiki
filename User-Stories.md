@@ -23,7 +23,7 @@
 * (With owner role) Click a delete button that will delete a server
 
 ## Update
-** If I am an admin or owner I want to be able to update server information**
+**If I am an admin or owner I want to be able to update server information**
 
 **Acceptance Criteria: As a user with valid credentials I should be able to update the following:**
 * Name
