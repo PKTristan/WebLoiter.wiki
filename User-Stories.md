@@ -4,7 +4,7 @@
 * I would like to be able to create a server
 
 **Acceptance Criteria: I should be able to**
-* Click create server and be prompted with a module to create a server
+* Click create server and be prompted with a modal to create a server
 * Upload a server avatar
 * Upload a server name
 * (Optional) Upload server details
