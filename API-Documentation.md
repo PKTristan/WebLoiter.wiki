@@ -144,6 +144,7 @@
 ## Channel within Server Endpoints
 
 * `POST /channels` - create a new channel
+
    * ```
          {"New Channel": {
                      "id": 2,
@@ -151,8 +152,27 @@
                       "server_id": 2 
          }}
      ``` 
-* `GET /channels/:id` - get a specific channel by ID 
-* `PUT /channel/:id` - edit a channel by ID 
+
+* `GET /channels/:id` - get a specific channel by ID
+   
+   * ```
+         {"Channel": {
+                   "id": 1,
+                   "channel_name": '# general',
+                   "server_id": 2
+         }}
+     ```
+
+* `PUT /channel/:id` - edit a channel by ID
+
+   * ```
+         {"Channel": {
+                   "id": 1,
+                   "channel_name": '# general',
+                   "server_id": 2
+         }}
+     ``` 
+
 * `DELETE /channels/:id` - delete a specific channel by ID 
 * `POST /channel/:id/message` - send a message in channel 
 * `GET /channel/:id/messages` - get all messages in channel 
