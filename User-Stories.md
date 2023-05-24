@@ -23,7 +23,7 @@
 * (With owner role) Click a delete button that will delete a server
 
 ## Update
-**If I am an admin or owner I want to be able to update server information**
+* If I am an admin or owner I want to be able to update server information
 
 **Acceptance Criteria: As a user with valid credentials I should be able to update the following:**
 * Name
@@ -32,7 +32,7 @@
 
 
 ## Delete
-**I want to be able to delete a server if I am the owner of it**
+* I want to be able to delete a server if I am the owner of it
 
 **Acceptance Criteria: As valid server owner I..**
 * Should be displayed a delete button
@@ -42,7 +42,7 @@
 # Channels within Servers
 
 ## Create
-**I want to be able to create post in channels**
+* I want to be able to create post in channels
 **As a server admin/owner I want to be able to create a channel**
 
 
@@ -54,8 +54,7 @@
 **I want to have displayed**
 * Channels within my current server
 * Post in channels
-
-**Acceptance Criteria: 
+ 
 
 **Acceptance Criteria: A logged in user should be able to**
 * View channels in a server
