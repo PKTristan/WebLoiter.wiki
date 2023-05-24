@@ -195,8 +195,30 @@
        }
      ``` 
   
-* `POST /channel/:id/message` - send a message in channel 
-* `GET /channel/:id/messages` - get all messages in channel 
+* `POST /channel/:id/message` - send a message in channel
+
+   * ```
+       {"New Message": {
+                     "id": 1,
+                     "message": 'hey guys whats up! imma hop on in 10 min',
+                     "user_id": 1,
+                     "channel_id": 2
+       }}  
+     ``` 
+
+* `GET /channel/:id/messages` - get all messages in channel
+
+   * ```
+       {"Messages": [
+                     {
+                     "id": 1,
+                     "message": 'hey guys whats up! imma hop on in 10 min',
+                     "user_id": 1,
+                     "channel_id": 2
+                     }
+       ]}  
+     ``` 
+    
 
 ## Message Endpoints
 
