@@ -5,3 +5,11 @@
 # Login/ Signup Modals
 
 ![modals](https://i.imgur.com/E5Mtvgj.jpg)
+
+# Servers & Channels
+
+![serverschannels](https://i.imgur.com/jXiq3rB.jpg)
+
+
+
+
