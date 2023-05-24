@@ -222,8 +222,24 @@
 
 ## Message Endpoints
 
-* `PUT /message/:id `- update a specific message by ID 
+* `PUT /message/:id `- update a specific message by ID
+
+* ```
+       {"Message": {
+                     "id": 1,
+                     "message": 'hey guys whats up! imma hop on in 15 min',
+                     "user_id": 1,
+                     "channel_id": 2
+       }}  
+     ``` 
+ 
 * `DELETE /message/:id` - delete a message by ID
+
+   * ```
+       {
+         "message": 'Successfuly deleted.'
+       }
+     ``` 
 
 
 
