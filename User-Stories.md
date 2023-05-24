@@ -79,7 +79,7 @@
 * If I am in a server, I want to be able to create a message in that servers channel
 
 **Acceptance Criteria: I should be able to..**
-* Send non-empty messages to a channel
+* Send messages to a channel
 
 
 
