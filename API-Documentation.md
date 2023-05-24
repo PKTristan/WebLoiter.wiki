@@ -18,6 +18,7 @@
        {
          "message": 'Successfuly logged out.'
        }
+
      ``` 
          
 *  `POST /signup` - create a new user
