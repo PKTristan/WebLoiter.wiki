@@ -10,6 +10,11 @@
 
 ![serverschannels](https://i.imgur.com/jXiq3rB.jpg)
 
+# Private Server & Create Server Modal
+
+![dms/modal](https://i.imgur.com/mETnNOP.jpg)
+
+
 
 
 
