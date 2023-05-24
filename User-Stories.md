@@ -1,3 +1,5 @@
+**If I am not logged in I want to be redirected to the homepage**
+
 # Servers
 
 ## Create 
