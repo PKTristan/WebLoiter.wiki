@@ -16,11 +16,9 @@
 * Other members in the server
 * Existing channels in the server
 
-
 **Acceptance Criteria: I should be able to**
 * View all servers, where I am a member
 * Click server avatar and be redirected to server page
-
 
 ## Update
 * If I am an admin or owner I want to be able to update server information
@@ -29,7 +27,6 @@
 * Name
 * Avatar
 * Details
-
 
 ## Delete
 * I want to be able to delete a server if I am the owner of it
@@ -52,18 +49,15 @@
 **I want to have displayed**
 * Channels within my current server
 * Post in channels
- 
 
 **Acceptance Criteria: I should be able to**
 * View channels in a server
-
 
 ## Update
 * I should be able to update a channel name if I have valid permissions
 
 **Acceptance Criteria: I should be able to..**
 * Edit a channel name
-
 
 ## Delete
 * I should be able to delete a channel if I have valid permissions
@@ -80,8 +74,6 @@
 
 **Acceptance Criteria: I should be able to..**
 * Send messages to a channel
-
-
 
 ## Read
 * If I am in a server, I want to be able to view all messages in that servers channel
@@ -109,21 +101,19 @@
 * I want to be able to send private messages to other users
 
 **Acceptance Criteria: I should be able to..**
-* Send private messages to other users
-
+* Send direct messages to other users via private server
 
 ## Read
 * I want to be able to read and receive messages from other users
 
 **Acceptance Criteria: I should be able to..**
-* Receive private messages from other users
-
+* Receive direct messages from other users
 
 ## Delete
-* If I accidentally send a message, I want to be able to delete it
+* I would like to delete direct messages in my private server
 
 **Acceptance Criteria: I should be able to..**
-* Delete messages only if I am the sender
+* Delete direct messages
 * Be prompted a confirmation modal prior to deletion
 * Be given confirmation of deletion
 
