@@ -19,7 +19,7 @@
 
 **Acceptance Criteria: I should be able to**
 * View all servers, where I am a member
-* Click server image and be redirected to server page
+* Click server avatar and be redirected to server page
 
 
 ## Update
