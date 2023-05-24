@@ -1,3 +1,3 @@
 # Home Page 
 
-![Home Page](https://imgur.com/fjsiSzP)
+![HomePage](https://imgur.com/fjsiSzP)
