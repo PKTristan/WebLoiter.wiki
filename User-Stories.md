@@ -68,6 +68,11 @@
 ## Delete
 * I should be able to delete a channel if I have valid permissions
 
+**Acceptance Criteria: I should be able to..**
+* Delete a channel
+* Be prompted a confirmation modal prior to deletion
+* Be given confirmation of deletion
+
 # Messages
 
 ## Create
@@ -93,6 +98,11 @@
 ## Delete
 * I want to be able to delete any messages I have sent in a channel
 
+**Acceptance Criteria: I should be able to..**
+* Delete a message
+* Be prompted a confirmation modal prior to deletion
+* Be given confirmation of deletion
+
 # Messaging via Private Server
 
 ## Create
@@ -114,6 +124,8 @@
 
 **Acceptance Criteria: I should be able to..**
 * Delete messages only if I am the sender
+* Be prompted a confirmation modal prior to deletion
+* Be given confirmation of deletion
 
 
 
