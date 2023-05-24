@@ -7,6 +7,11 @@
   * I should see a plus sign icon in my server nav bar
     * when I hover over the plus sign it should have a popup
       saying create server
+    * when i click on the plus sign it should open a modal with
+      the create server form
+* In my create server form the create server button should be
+  disabled if all required fields are empty
+* If any errors, they should be displayed on the form
 
 
 ## Read
