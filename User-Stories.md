@@ -42,8 +42,7 @@
 # Channels within Servers
 
 ## Create
-* I want to be able to create post in channels
-**As a server admin/owner I want to be able to create a channel**
+* I want to be able to create a channel
 
 **Acceptance Criteria: I should be able to**
 * Create a post in a channel
@@ -68,7 +67,7 @@
 
 
 ## Delete
-* I should be able to delete a post I made
+* I should be able to delete a channel if I have valid permissions
 
 # Messages
 
