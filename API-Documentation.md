@@ -46,7 +46,7 @@
         ```
 
 
-*  `GET /user/:id` - get a specific user by ID
+*  `GET /users/:id` - get a specific user by ID
 
      * ``` 
            {"User": {
@@ -55,7 +55,7 @@
                  }} 
         ```
 
-*  `GET /user/:id/servers` - get a users servers
+*  `GET /users/:id/servers` - get a users servers
 
     * ```
            {"User": {
@@ -71,7 +71,7 @@
                             }]}
        ```
   
-*  `GET /user` - get current user
+*  `GET /users` - get current user
 
      * ``` 
            {"User": {
