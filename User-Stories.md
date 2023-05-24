@@ -17,10 +17,9 @@
 **If I am not logged in I want to be redirected to the homepage**
 
 **Acceptance Criteria: I should be able to**
-* View servers only with valid permissions
+* View all servers, where I am a member
 * Click server image and be redirected to server page
-* (With admin role) Click an update button that redirects to the update server forum
-* (With owner role) Click a delete button that will delete a server
+
 
 ## Update
 * If I am an admin or owner I want to be able to update server information
