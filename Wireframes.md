@@ -1,3 +1,7 @@
 # Home Page 
 
 ![HomePage](https://i.imgur.com/fjsiSzP.jpg)
+
+# Login/ Signup Modals
+
+![modals](https://i.imgur.com/E5Mtvgj.jpg)
