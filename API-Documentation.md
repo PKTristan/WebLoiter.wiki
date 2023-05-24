@@ -14,7 +14,11 @@
 
 *  `DELETE /logout` - logout specific user by ID
 
-    * `{ "message": 'Successfully logged out.' }` 
+    * ```
+       {
+         "message": 'Successfuly logged out.'
+       }
+     ``` 
          
 *  `POST /signup` - create a new user
  
@@ -32,7 +36,12 @@
 
 *  `GET /user/:id` - get a specific user by ID
 
-    * `{"User": {"id": 1, "user_name": 'demo_user'}}`
+     * ``` 
+           {"User": {
+              "id": 1,
+              "user_name": 'demo_user'
+                 }} 
+        ```
 
 *  `GET /user/:id/servers` - get a users servers
 
@@ -52,7 +61,12 @@
   
 *  `GET /user` - get current user
 
-    * `{"User": {"id": 1, "user_name": 'demo_user'}}`
+     * ``` 
+           {"User": {
+              "id": 1,
+              "user_name": 'demo_user'
+                 }} 
+        ```
 
 ## Server Endpoints
 
