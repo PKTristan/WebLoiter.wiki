@@ -1,4 +1,4 @@
-**If I am not logged in I want to be redirected to the homepage**
+**If I am not logged in I want to be remain at the homepage**
 
 # Servers
 
