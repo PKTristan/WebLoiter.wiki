@@ -15,3 +15,7 @@
 ## [API Documentation](https://github.com/PKTristan/WebLoiter/wiki/API-Documentation)
 
   API Docs
+
+## [Wireframes](https://github.com/PKTristan/WebLoiter/wiki/Wireframes)
+
+  Wireframes
