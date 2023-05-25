@@ -59,13 +59,14 @@
   * There should be an "X" symbol that if clicked cancels and resets name to its unaltered value
 
 ## Delete
-* I should see a trash can symbol next to the edit button only if I am an admin/owner
-* When I hover over the trash can the word "delete" should be displayed
-* Upon clicking the trash can symbol I should be prompted with a confirmation form modal
-* If I click submit button, I expect to be shown confirmation of my successful deletion
-  * If an error occurs I would like to see "Can not delete channel" displayed on the form
-  * If submit is successful, I should be rerouted to my server homepage
-* If I click cancel button, I should return to server homepage
+* As a logged in user:
+  * I should see a trash can symbol next to the edit button only if I am an admin/owner
+  * When I hover over the trash can the word "delete" should be displayed
+    * Upon clicking the trash can symbol I should be prompted with a confirmation form modal
+      * If I click submit button, I expect to be shown confirmation of my successful deletion
+      * If an error occurs I would like to see "Can not delete channel" displayed on the form
+      * If submit is successful, I should be rerouted to my server homepage
+  * If I click cancel button, I should return to server homepage
 
 # Messages
 
@@ -92,11 +93,12 @@
     * I should be able to press my esc key to cancel my edit
 
 ## Delete
-* I should see a trash can symbol only when hovering on a message I sent
-  * If I hover on the trash can symbol I should see a popup tag displaying "delete"
-* If I click on the trash can I should be prompted with a confirmation form modal
-  * If I click submit button my message should no longer be displayed in the channel
-  * If I click cancel button my message should still be displayed in the channel
+* As a logged in user:
+  * I should see a trash can symbol only when hovering on a message I sent
+    * If I hover on the trash can symbol I should see a popup tag displaying "delete"
+  * If I click on the trash can I should be prompted with a confirmation form modal
+    * If I click submit button my message should no longer be displayed in the channel
+    * If I click cancel button my message should still be displayed in the channel
 
 # Messaging via Private Server
 
