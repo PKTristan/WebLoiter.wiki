@@ -35,38 +35,32 @@
   * When hovering over trash can I should see a popup with the word "delete"
   * Clicking on delete button prompts a confirmation modal
 * If I click cancel, I should be redirected to my server
-* If I click yes, I should be retdirecected to the next server in my list. If I have no other servers I should be shown my private server.
+* If I click yes, I should be redirecected to the next server in my list. If I have no other servers I should be shown my private server.
 
 # Channels within Servers
 
 ## Create
-* I want to be able to create a channel
-
-**Acceptance Criteria: I should be able to**
-* Create a post in a channel
-* With valid permissions create a channel
+* I should see a plus sign at the top of my channels list
+* If I click the plus sign a "Create Channel" form should pop up
+* I should be able to input a Chanel Name as long as its length is more than 3 characters
 
 ## Read
-**I want to have displayed**
-* Channels within my current server
-* Post in channels
-
-**Acceptance Criteria: I should be able to**
-* View channels in a server
+* I want to have displayed channels within my current server
+* I want to see post in my channels
 
 ## Update
-* I should be able to update a channel name if I have valid permissions
-
-**Acceptance Criteria: I should be able to..**
-* Edit a channel name
+* I should see a edit symbol next to the name of my channel only if I am an admin/owner
+* When I click the edit symbol a check mark symbol replaces the edit symbol for submit
+* There should be an "X" symbol that if clicked cancels and resets name to its unaltered value
 
 ## Delete
-* I should be able to delete a channel if I have valid permissions
-
-**Acceptance Criteria: I should be able to..**
-* Delete a channel
-* Be prompted a confirmation modal prior to deletion
-* Be given confirmation of deletion
+* I should see a trash can symbol next to the edit button only if I am an admin/owner
+* When I hover over the trash can the word "delete" should be displayed
+* Upon clicking the trash can symbol I should be prompted with a confirmation form modal
+* If I click submit button, I expect to be shown confirmation of my successful deletion
+  * If an error occurs I would like to see "Can not delete channel" displayed on the form
+  * If submit is successful, I should be rerouted to my server homepage
+* If I click cancel button, I should return to server homepage
 
 # Messages
 
