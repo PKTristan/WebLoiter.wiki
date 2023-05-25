@@ -106,9 +106,6 @@
 * When on a users page I should see an option to send them a private message
   * If I have not messaged this user a new channel should be created in my private message server
   * If I have messaged this user I should be directed to the existing channel
-* I should be able to type in a text box that remains at the bottom of my messages page
-* If I press enter my message should be displayed at the bottom of the private message channel
-* I should see a "+" symbol that allows me to add a photo to my message
 
 ## Read
 * As a logged in user, I should be able to navigate to my direct messages by clicking a button in my top left corner
@@ -120,10 +117,6 @@
 
 
 ## Delete
-* I should see a trash can when I hover over a message that I sent
-* If I click on the trash can I should be prompted with a confirmation form modal asking to delete my message
-  * If I confirm delete my message should no longer be displayed in the private servers channel
-  * If I click cancel then the modal should close
 * If I hover on a user in my chat channel I should see a trash can
   * If I click on that trash can I should be able to delete the existing private channel
 * If I click on the trash can I should be prompted with a confirmation form modal asking to delete my message
