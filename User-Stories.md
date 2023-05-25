@@ -41,16 +41,18 @@
 
 ## Create
 * I should see a plus sign at the top of my channels list
-* If I click the plus sign a "Create Channel" form should pop up
-* I should be able to input a Chanel Name as long as its length is more than 3 characters
+* If I click the plus sign a new channel text box should appear at the top of my channel
+* There should be a submit button that when clicked will place the channel at the bottom of the channels list
+* I should be able to input a Chanel Name as long as its length is at least 3 characters
 
 ## Read
-* I want to have displayed channels within my current server
-* I want to see post in my channels
+* I want to have a list of channels in my server on the left side of the screen at all times
+* I should see post from the current channel on the right side of my screen
+* If I click on a different channel I should be redirected to that channels webpage
 
 ## Update
 * I should see a edit symbol next to the name of my channel only if I am an admin/owner
-* When I click the edit symbol a check mark symbol replaces the edit symbol for submit
+* When I click the edit symbol a check mark replaces the edit symbol for submit
 * There should be an "X" symbol that if clicked cancels and resets name to its unaltered value
 
 ## Delete
@@ -65,30 +67,29 @@
 # Messages
 
 ## Create
-* If I am in a server, I want to be able to create a message in that servers channel
-
-**Acceptance Criteria: I should be able to..**
-* Send messages to a channel
+* I should be able to type in a text box that remains at the bottom of my messages
+* If I press enter my message should be displayed in the channel
+* I should see a "+" symbol that allows me to add a photo to my message
 
 ## Read
-* If I am in a server, I want to be able to view all messages in that servers channel
-
-**Acceptance Criteria: I should be able to..**
-* View messages in a channel
+* I should see the date and time of all messages in a channel
+* I should see the username and avatar of the message sender
+* If I click on the avatar or username of the message sender I should be redirected to the users page
 
 ## Update 
-* I want to be able to update any messages I sent in a channel
-
-**Acceptance Criteria: I should be able to..**
-* Edit messages that I sent in a channel
+* I should see a pencil button/symbol only when hovering on a message I sent
+  * If I hover on the pencil the I should see a popup tag displaying "edit"
+* If I click on the pencil I should be able to edit my message in its current place
+  * I should be able to press enter to submit my changes to my message
+    * If I make any changes I should have "(edited)" added the end of the message
+  * I should be able to press my esc key to cancel my edit
 
 ## Delete
-* I want to be able to delete any messages I have sent in a channel
-
-**Acceptance Criteria: I should be able to..**
-* Delete a message
-* Be prompted a confirmation modal prior to deletion
-* Be given confirmation of deletion
+* I should see a trash can symbol only when hovering on a message I sent
+  * If I hover on the trash can symbol I should see a popup tag displaying "delete"
+* If I click on the trash can I should be prompted with a confirmation form modal
+  * If I click submit button my message should no longer be displayed in the channel
+  * If I click cancel button my message should still be displayed in the channel
 
 # Messaging via Private Server
 
