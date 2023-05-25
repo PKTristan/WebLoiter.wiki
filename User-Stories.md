@@ -103,25 +103,28 @@
 # Messaging via Private Server
 
 ## Create
-* When on a users page I should see an option to send them a private message
-  * If I have not messaged this user a new channel should be created in my private message server
-  * If I have messaged this user I should be directed to the existing channel
+* As a logged in user:
+  * When on a users page I should see an option to send them a private message
+    * If I have not messaged this user a new channel should be created in my private message server
+    * If I have messaged this user I should be directed to the existing channel
 
 ## Read
-* As a logged in user, I should be able to navigate to my direct messages by clicking a button in my top left corner
-  * I should see a list of users that I have messaged on the left side of my screen
-  * I should see the username and avatar for a user that I have a private chat channel with
-* I should be directed to the private channel when clicking from the list of users
-* I want to be able to see the time another user sent me a message if I hover on it
-* If I receive a message with an image I want it to be rendered in the private server channel
+* As a logged in user:
+  * I should be able to navigate to my direct messages by clicking a button in my top left corner
+    * I should see a list of users that I have messaged on the left side of my screen
+    * I should see the username and avatar for a user that I have a private chat channel with
+  * I should be directed to the private channel when clicking from the list of users
+  * I want to be able to see the time another user sent me a message if I hover on it
+  * If I receive a message with an image I want it to be rendered in the private server channel
 
 
 ## Delete
-* If I hover on a user in my chat channel I should see a trash can
-  * If I click on that trash can I should be able to delete the existing private channel
-* If I click on the trash can I should be prompted with a confirmation form modal asking to delete my message
-  * If I confirm delete the user should no longer be displayed in my list
-  * If I click cancel then the modal should close
+* As a logged in user:
+  * If I hover on a user in my chat channel I should see a trash can
+    * If I click on that trash can I should be able to delete the existing private channel
+  * If I click on the trash can I should be prompted with a confirmation form modal asking to delete my message
+    * If I confirm delete the user should no longer be displayed in my list
+    * If I click cancel then the modal should close
 
 
 
