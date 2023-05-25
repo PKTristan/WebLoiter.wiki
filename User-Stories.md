@@ -34,8 +34,8 @@
 * If I am the owner of a server, I should see a trash can symbol next to the edit button
   * When hovering over trash can I should see a popup with the word "delete"
   * Clicking on delete button prompts a confirmation modal
-* If I click cancel, I should be redirected to my homepage
-* If I click yes, I should be given a confirmation of my server deletion and returned to homepage
+* If I click cancel, I should be redirected to my server
+* If I click yes, I should be retdirecected to the next server in my list. If I have no other servers I should be shown my private server.
 
 # Channels within Servers
 
