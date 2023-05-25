@@ -35,7 +35,7 @@
   * When hovering over trash can I should see a popup with the word "delete"
   * Clicking on delete button prompts a confirmation modal
 * If I click cancel, I should be redirected to my server
-* If I click yes, I should be redirecected to the next server in my list. If I have no other servers I should be shown my private server.
+* If I click yes, I should be redirected to the next server in my list. If I have no other servers I should be shown my private server.
 
 # Channels within Servers
 
@@ -67,14 +67,15 @@
 # Messages
 
 ## Create
-* I should be able to type in a text box that remains at the bottom of my messages
-* If I press enter my message should be displayed in the channel
+* I should be able to type in a text box that remains at the bottom of my messages page
+* If I press enter my message should be displayed at the bottom of the channel
 * I should see a "+" symbol that allows me to add a photo to my message
 
 ## Read
 * I should see the date and time of all messages in a channel
 * I should see the username and avatar of the message sender
 * If I click on the avatar or username of the message sender I should be redirected to the users page
+* I should have a scroll bar that allows me to scroll through messages
 
 ## Update 
 * I should see a pencil button/symbol only when hovering on a message I sent
@@ -94,24 +95,34 @@
 # Messaging via Private Server
 
 ## Create
-* I want to be able to send private messages to other users
-
-**Acceptance Criteria: I should be able to..**
-* Send direct messages to other users via private server
+* When on a users page I should see an option to send them a private message
+  * If I have not messaged this user a new channel should be created in my private message server
+  * If I have messaged this user I should be directed to the existing channel
+* I should be able to type in a text box that remains at the bottom of my messages page
+* If I press enter my message should be displayed at the bottom of the private message channel
+* I should see a "+" symbol that allows me to add a photo to my message
 
 ## Read
-* I want to be able to read and receive messages from other users
+* As a logged in user, I should be able to navigate to my direct messages by clicking a button in my top left corner
+  * I should see a list of users that I have messaged on the left side of my screen
+  * I should see the username and avatar for a user that I have a private chat channel with
+* I should be directed to the private channel when clicking from the list of users
+* I want to be able to see the time another user sent me a message if I hover on it
+* If I receive a message with an image I want it to be rendered in the private server channel
 
-**Acceptance Criteria: I should be able to..**
-* Receive direct messages from other users
 
 ## Delete
-* I would like to delete direct messages in my private server
+* I should see a trash can when I hover over a message that I sent
+* If I click on the trash can I should be prompted with a confirmation form modal asking to delete my message
+  * If I confirm delete my message should no longer be displayed in the private servers channel
+  * If I click cancel then the modal should close
+* If I hover on a user in my chat channel I should see a trash can
+  * If I click on that trash can I should be able to delete the existing private channel
+* If I click on the trash can I should be prompted with a confirmation form modal asking to delete my message
+  * If I confirm delete the user should no longer be displayed in my list
+  * If I click cancel then the modal should close
 
-**Acceptance Criteria: I should be able to..**
-* Delete direct messages
-* Be prompted a confirmation modal prior to deletion
-* Be given confirmation of deletion
+
 
 
 
