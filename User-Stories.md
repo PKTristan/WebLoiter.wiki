@@ -40,20 +40,23 @@
 # Channels within Servers
 
 ## Create
-* I should see a plus sign at the top of my channels list
-* If I click the plus sign a new channel text box should appear at the top of my channel
-* There should be a submit button that when clicked will place the channel at the bottom of the channels list
-* I should be able to input a Chanel Name as long as its length is at least 3 characters
+* As a server owner/admin:
+  * I should see a plus sign at the top of my channels list
+  * If I click the plus sign a new channel text box should appear at the top of my channel
+  * There should be a submit button that when clicked will place the channel at the bottom of the channels list
+  * I should be able to input a Chanel Name as long as its length is at least 3 characters
 
 ## Read
-* I want to have a list of channels in my server on the left side of the screen at all times
-* I should see post from the current channel on the right side of my screen
-* If I click on a different channel I should be redirected to that channels webpage
+* As a logged in user:
+  * I want to have a list of channels in my server on the left side of the screen at all times
+  * I should see post from the current channel on the right side of my screen
+  * If I click on a different channel I should be redirected to that channels webpage
 
 ## Update
-* I should see a edit symbol next to the name of my channel only if I am an admin/owner
-* When I click the edit symbol a check mark replaces the edit symbol for submit
-* There should be an "X" symbol that if clicked cancels and resets name to its unaltered value
+* As a logged in user:
+  * I should see a edit symbol next to the name of my channel only if I am an admin/owner
+  * When I click the edit symbol a check mark replaces the edit symbol for submit
+  * There should be an "X" symbol that if clicked cancels and resets name to its unaltered value
 
 ## Delete
 * I should see a trash can symbol next to the edit button only if I am an admin/owner
@@ -67,23 +70,26 @@
 # Messages
 
 ## Create
-* I should be able to type in a text box that remains at the bottom of my messages page
-* If I press enter my message should be displayed at the bottom of the channel
-* I should see a "+" symbol that allows me to add a photo to my message
+* As a logged in user:
+  * I should be able to type in a text box that remains at the bottom of my messages page
+  * If I press enter my message should be displayed at the bottom of the channel
+  * I should see a "+" symbol that allows me to add a photo to my message
 
 ## Read
-* I should see the date and time of all messages in a channel
-* I should see the username and avatar of the message sender
-* If I click on the avatar or username of the message sender I should be redirected to the users page
-* I should have a scroll bar that allows me to scroll through messages
+* As a logged in user:
+  * I should see the date and time of all messages in a channel
+  * I should see the username and avatar of the message sender
+  * If I click on the avatar or username of the message sender I should be redirected to the users page
+  * I should have a scroll bar that allows me to scroll through messages
 
-## Update 
-* I should see a pencil button/symbol only when hovering on a message I sent
-  * If I hover on the pencil the I should see a popup tag displaying "edit"
-* If I click on the pencil I should be able to edit my message in its current place
-  * I should be able to press enter to submit my changes to my message
-    * If I make any changes I should have "(edited)" added the end of the message
-  * I should be able to press my esc key to cancel my edit
+## Update
+* As a logged in user: 
+  * I should see a pencil button/symbol only when hovering on a message I sent
+    * If I hover on the pencil the I should see a popup tag displaying "edit"
+  * If I click on the pencil I should be able to edit my message in its current place
+    * I should be able to press enter to submit my changes to my message
+      * If I make any changes I should have "(edited)" added the end of the message
+    * I should be able to press my esc key to cancel my edit
 
 ## Delete
 * I should see a trash can symbol only when hovering on a message I sent
