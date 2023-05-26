@@ -78,6 +78,7 @@
                            "display_name": Demo User,
                            "id": 1,
                            "avi": img.url
+                         }
            }
        ```
   
