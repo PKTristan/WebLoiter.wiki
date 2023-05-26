@@ -7,8 +7,8 @@
 state: {
  session: {},
  users: {},
- servers: {currServer: {}},
- channels: {currChannel: {}} 
+ servers: {servers: {}, currServer: {}},
+ channels: {channels: {}, currChannel: {}} 
 }
 
 ```
@@ -19,8 +19,8 @@ state: {
 state: {
  session: {currUser: {id: #, user_name:  'string', display_name: 'string', email: 'string', profile_pic: 'url', bio: 'text'}},
  users: {users: {{id: #, user_name:  'string', display_name: 'string', email: 'string', profile_pic: 'url', bio: 'text'}, ....}},
- servers: {currServer: {}},
- channels: {currChannel: {}}  
+ servers: {servers: {}, currServer: {}},
+ channels: {channels: {}, currChannel: {}}  
 }
 ```
 
@@ -30,8 +30,8 @@ state: {
 state: {
  session: {},
  users: {},
- servers: {currServer: {}},
- channels: {currChannel: {}} 
+ servers: {servers: {}, currServer: {}},
+ channels: {channels: {}, currChannel: {}} 
 }
 
 ```
@@ -42,10 +42,8 @@ state: {
 state: {
  session: {},
  users: {},
- servers: {currServer: {}},
- channels: {currChannel: {}} 
+ servers: {servers: {}, currServer: {}},
+ channels: {channels: {}, currChannel: {}} 
 }
-
 ```
 
-## 
