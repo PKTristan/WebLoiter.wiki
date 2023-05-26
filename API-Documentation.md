@@ -11,6 +11,7 @@
               "display_name": 'Demo User',
               "email": 'demo_user@gmail.com',
               "avi": 'url.img',
+              "bio": 'bio'
            } 
         ```
 
