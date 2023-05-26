@@ -19,3 +19,7 @@
 ## [Wireframes](https://github.com/PKTristan/WebLoiter/wiki/Wireframes)
 
   Wireframes
+
+## [Redux State Shape](https://github.com/PKTristan/WebLoiter/wiki/Redux-State-Shape)
+
+  Redux State Shape
