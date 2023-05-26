@@ -5,11 +5,13 @@
 *  `POST /login` - user login
 
      * ``` 
-           {"User": {
+           {
               "id": 1,
-              "user_name": 'demo_user',
-              "email": 'demo_user@gmail.com'
-                 }} 
+              "username": 'demo_user',
+              "display_name": 'Demo User',
+              "email": 'demo_user@gmail.com',
+              "avi": 'url.img',
+           } 
         ```
 
 *  `DELETE /logout` - logout specific user by ID
@@ -41,7 +43,9 @@
            {"Users": [ 
               {
               "id": 1,
-              "user_name": 'demo_user'
+              "username": 'demo_user',
+              "display_name": 'Demo User',
+              "avi": 'img.url'
               }
            ]} 
         ```
@@ -50,35 +54,44 @@
 *  `GET /users/:id` - get a specific user by ID
 
      * ``` 
-           {"User": {
+           {
               "id": 1,
-              "user_name": 'demo_user'
-                 }} 
+              "username": 'demo_user',
+              "display_name": 'Demo User',
+           } 
         ```
 
 *  `GET /users/:id/servers` - get a users servers
 
     * ```
-           {"User": {
-                "id": 1, 
-                "user_name": 'demo_user', 
-                "Servers": [{
+           {                
+                 "Servers": [{
                             "id": 1, 
                             "server_name": 'justloiter', 
                             "owner_id": 1, 
                             "type": 'Gaming', 
                             "private": True, 
                             "direct_message": True
-                            }]}
+                            }],
+                 "User": {
+                           "username": demo_user,
+                           "display_name": Demo User,
+                           "id": 1,
+                           "avi": img.url
+           }
        ```
   
-*  `GET /users` - get current user
+*  `GET /users/me` - get current user
 
      * ``` 
-           {"User": {
+           {
               "id": 1,
-              "user_name": 'demo_user'
-                 }} 
+              "username": 'demo_user',
+              "display_name": 'Demo User',
+              "email": 'demo_user@gmail.com',
+              "avi": 'url.img',
+              "bio": 'my bio'
+           } 
         ```
 
 ## Server Endpoints
@@ -101,14 +114,14 @@
 * `GET /servers/:id` - get a specific server by ID
 
    * ```
-        {"Server": {
+        {
                "id": 1,
                "server_name": 'justloiter',
                "owner_id": 1,
                "type": 'Gaming',
                "private": True,
                "direct_message": True
-         }}       
+        }       
 
      ``` 
 
@@ -129,7 +142,7 @@
 * `POST /servers`- create a new server
 
     * ``` 
-        {"New Server": {
+        {
                      "id": 2,
                       "server_name": 'justkeepsniping',
                       "owner_id": 1,
@@ -141,14 +154,14 @@
                       "direct_message": False,
                       "createdAt": "2023-05-24 14:35:30", 
                       "updateAt": "2023-05-24 14:35:36" 
-        }}
+        }
 
       ```
 
 * `PUT /servers/:id` - update a specific server by ID
 
    * ``` 
-        {"Server": {
+        {
                      "id": 2,
                       "server_name": 'justkeepsnipin',
                       "owner_id": 1,
@@ -158,7 +171,7 @@
                       mw2',
                       "private": True,
                       "direct_message": False
-        }}
+        }
 
       ```
 
@@ -176,33 +189,33 @@
 * `POST /channels` - create a new channel
 
    * ```
-         {"New Channel": {
+         {
                      "id": 2,
                       "channel_name": '# custom-loadouts'
                       "server_id": 2,
                       "createdAt": "2023-05-24 14:35:30", 
                       "updateAt": "2023-05-24 14:35:36" 
-         }}
+         }
      ``` 
 
 * `GET /channels/:id` - get a specific channel by ID
    
    * ```
-         {"Channel": {
+         {
                    "id": 1,
                    "channel_name": '# general',
                    "server_id": 2
-         }}
+         }
      ```
 
-* `PUT /channel/:id` - edit a channel by ID
+* `PUT /channels/:id` - edit a channel by ID
 
    * ```
-         {"Channel": {
+         {
                    "id": 2,
                    "channel_name": '# share-loadouts',
                    "server_id": 2
-         }}
+         }
      ``` 
 
 * `DELETE /channels/:id` - delete a specific channel by ID
@@ -214,20 +227,20 @@
        }
      ``` 
   
-* `POST /channel/:id/message` - send a message in channel
+* `POST /channels/:id/messages` - send a message in channel
 
    * ```
-       {"New Message": {
+       {
                      "id": 1,
                      "message": 'hey guys whats up! imma hop on in 10 min',
                      "user_id": 1,
                      "channel_id": 2,
                      "createdAt": "2023-05-24 14:35:30", 
                      "updateAt": "2023-05-24 14:35:36" 
-       }}  
+       }
      ``` 
 
-* `GET /channel/:id/messages` - get all messages in channel
+* `GET /channels/:id/messages` - get all messages in channel
 
    * ```
        {"Messages": [
@@ -243,18 +256,18 @@
 
 ## Message Endpoints
 
-* `PUT /message/:id `- update a specific message by ID
+* `PUT /messages/:id `- update a specific message by ID
 
 * ```
-       {"Message": {
+       {
                      "id": 1,
                      "message": 'hey guys whats up! imma hop on in 15 min',
                      "user_id": 1,
                      "channel_id": 2
-       }}  
+       } 
      ``` 
  
-* `DELETE /message/:id` - delete a message by ID
+* `DELETE /messages/:id` - delete a message by ID
 
    * ```
        {
