@@ -40,10 +40,10 @@ state: {
 
 ```
 state: {
- session: {},
- users: {},
- servers: {servers: {}, currServer: {}},
- channels: {channels: {}, currChannel: {}} 
+ session: {currUser: {id, user_name, display_name, email, profile_pic, bio}},
+ users: {users: {{id, user_name, display_name, email, profile_pic, bio}, ....}},
+ servers: {servers: {{id, server_name, owner_id, type, avatar, server_details, private, direct_message}, ....}, currServer: {id, server_name, owner_id, type, avatar, private, direct_message}},
+ channels: {channels: {{id, channel_name, server_id}, ....}, currChannel: {id, channel_name, server_id}, (will load into channel that was clicked on)}  
 }
 ```
 
