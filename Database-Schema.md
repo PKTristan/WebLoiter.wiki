@@ -1,3 +1,3 @@
 # WebLoiter Database Schema
 
-![dbdiagram](https://i.imgur.com/pqAcPxb.png)
+![dbdiagram](https://i.imgur.com/deohqth.png)
