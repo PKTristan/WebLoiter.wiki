@@ -24,10 +24,10 @@
 
 ## Messaging via Private Servers
 
-* Logged in user can create a new private server
-* Logged in user can edit their private server
-* Logged in user can view channels within their private server
-* Logged in user can delete their private server 
+* Logged in user can create a new private channel within their dm server
+* Logged in user can edit their private channel
+* Logged in user can view private channels within their private server
+* Logged in user can delete their private channels within their private server
 
 
 
