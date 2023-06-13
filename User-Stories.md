@@ -9,8 +9,6 @@
       saying create server
     * when I click on the plus sign it should open a modal with
       the create server form
-* In my create server form the create server button should be
-  disabled if all required fields are empty
 * If any errors, they should be displayed on the form
 
 
