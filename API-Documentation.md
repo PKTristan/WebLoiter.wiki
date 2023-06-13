@@ -30,9 +30,7 @@
             {
                 "id": 1, 
                 "user_name": 'demo_user', 
-                "email": 'demo_user@gmail.com', 
-                "createdAt": "2023-05-24 14:35:30", 
-                "updateAt": "2023-05-24 14:35:36" 
+                "email": 'demo_user@gmail.com' 
             }
       ```
 
@@ -48,8 +46,7 @@
                      "type": 'Gaming', 
                      "avatar": 'image.url', 
                      "private": True, 
-                     "direct_message": True, 
-                     "createdAt": "2023-05-24 14:35:30"
+                     "direct_message": True          
                      }]}
        ```
 
@@ -93,9 +90,7 @@
                       "server_details": 'this server is mostly for convos about snipers loadouts in 
                       mw2',
                       "private": True,
-                      "direct_message": False,
-                      "createdAt": "2023-05-24 14:35:30", 
-                      "updateAt": "2023-05-24 14:35:36" 
+                      "direct_message": False
         }
 
       ```
@@ -134,9 +129,7 @@
          {
                      "id": 2,
                       "channel_name": '# custom-loadouts'
-                      "server_id": 2,
-                      "createdAt": "2023-05-24 14:35:30", 
-                      "updateAt": "2023-05-24 14:35:36" 
+                      "server_id": 2 
          }
      ``` 
 
@@ -176,9 +169,7 @@
                      "id": 1,
                      "message": 'hey guys whats up! imma hop on in 10 min',
                      "user_id": 1,
-                     "channel_id": 2,
-                     "createdAt": "2023-05-24 14:35:30", 
-                     "updateAt": "2023-05-24 14:35:36" 
+                     "channel_id": 2
        }
      ``` 
 
