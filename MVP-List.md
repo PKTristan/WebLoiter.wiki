@@ -5,15 +5,15 @@
 
 * Logged in user can create a new server
 * Logged in user can edit their server
-* Logged in user can view a server
+* Logged in user can view servers they are members of
 * Logged in user can delete their server
 
 ## Channels
 
-* Logged in user can create a channel within a server 
-* Logged in user can delete channel within a server 
-* Logged in user can update a channel in a server 
-* Logged in user can read channel messages and information  
+* Logged in user can create a channel within a server they own 
+* Logged in user can delete channel within a server they own
+* Logged in user can update a channel in a server they own
+* Logged in user can read channel messages and information   
 
 ## Messaging
 
